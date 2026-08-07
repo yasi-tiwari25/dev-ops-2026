@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Breast Cancer Classification</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+padding:30px;
+}
+
+.container{
+width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+input{
+width:100%;
+padding:8px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#0078ff;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+}
+
+.result{
+margin-top:20px;
+font-size:24px;
+color:green;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Breast Cancer Classification</h1>
+
+<form method="POST">
+
+<div class="grid">
+
+{% for feature in features %}
+
+<div>
+
+<label>{{feature}}</label>
+
+<input
+type="number"
+step="any"
+name="{{feature.replace(' ','_')}}"
+required>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<button type="submit">
+
+Predict
+
+</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+
+Prediction : {{prediction}}
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>
