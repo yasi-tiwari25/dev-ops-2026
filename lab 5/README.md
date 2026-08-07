@@ -188,4 +188,6 @@ HF_REPO_ID=yasi-tiwari25/boston-housing-rf
 
 ```
 https://huggingface.co/yasi-tiwari25/boston-housing-rf
+
+after navigating to link click on files and versions to view model.pkl
 ```
