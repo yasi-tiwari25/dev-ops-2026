@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated datasets
+data/train.csv
+data/test.csv
+
+# Trained model
+models/model.pkl
+
+# Evaluation output
+metrics.json
+
+# Optional
+.pytest_cache/
